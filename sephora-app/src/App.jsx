@@ -146,8 +146,7 @@ export default function App() {
           </div>
         </div>
       )}
-
-    <audio ref={audioRef} src="/funny sound.wav" loop preload="auto" />
+<audio ref={audioRef} src="/funny-sound.wav" loop preload="auto" />
     </div>
   );
 }
